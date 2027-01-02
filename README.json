@@ -18,10 +18,10 @@
                 "language": null,
                 "license": "CC-BY-SA-4.0",
                 "last_commit": "2026-11-07T16:03:02Z",
-                "open_issues": 45,
+                "open_issues": 48,
                 "owner": "jwasham",
                 "repo": "coding-interview-university",
-                "stars": 366295,
+                "stars": 366435,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -81,10 +81,10 @@
                 "language": "Java",
                 "license": null,
                 "last_commit": "2024-08-18T08:21:57Z",
-                "open_issues": 670,
+                "open_issues": 672,
                 "owner": "kunal-kushwaha",
                 "repo": "DSA-Bootcamp-Java",
-                "stars": 24342,
+                "stars": 24357,
                 "topics": [
                   "algorithms",
                   "competitive-programming",
@@ -229,10 +229,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-12-22T04:56:11Z",
-                "open_issues": 274,
+                "open_issues": 306,
                 "owner": "TheAlgorithms",
                 "repo": "Python",
-                "stars": 227046,
+                "stars": 227101,
                 "topics": [
                   "algorithm",
                   "algorithm-competitions",
@@ -264,11 +264,11 @@
                 "id": 63477660,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-12-29T18:24:23Z",
-                "open_issues": 23,
+                "last_commit": "2027-01-01T12:16:09Z",
+                "open_issues": 52,
                 "owner": "TheAlgorithms",
                 "repo": "Java",
-                "stars": 67670,
+                "stars": 67736,
                 "topics": [
                   "algorithm",
                   "algorithm-challenges",
@@ -297,10 +297,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-07-26T02:43:08Z",
-                "open_issues": 462,
+                "open_issues": 469,
                 "owner": "trekhleb",
                 "repo": "javascript-algorithms",
-                "stars": 196790,
+                "stars": 196780,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -327,10 +327,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-12-24T08:44:26Z",
-                "open_issues": 38,
+                "open_issues": 39,
                 "owner": "keon",
                 "repo": "algorithms",
-                "stars": 25599,
+                "stars": 25594,
                 "topics": [
                   "algorithm",
                   "algorithms",
@@ -358,10 +358,10 @@
                 "language": "Java",
                 "license": "MIT",
                 "last_commit": "2026-11-09T15:46:08Z",
-                "open_issues": 51,
+                "open_issues": 52,
                 "owner": "williamfiset",
                 "repo": "algorithms",
-                "stars": 18924,
+                "stars": 18927,
                 "topics": [
                   "adjacency",
                   "adjacency-matrix",
@@ -403,7 +403,7 @@
                 "open_issues": 82,
                 "owner": "algorithm-visualizer",
                 "repo": "algorithm-visualizer",
-                "stars": 49868,
+                "stars": 49955,
                 "topics": [
                   "algorithm",
                   "animation",
@@ -484,15 +484,15 @@
               "repo_info": {
                 "archived": false,
                 "description": "Synapsa Commons: free, hands-on AI courses that run anywhere (Colab, Kaggle, Binder, Codespaces, Jupyter). EU AI Act conformity evidence, model validation, predictive maintenance, document extraction, retrieval and RAG, AI agents and MCP, a simulated humanoid. Every lesson autograded. From the team building Synapsa.",
-                "homepage": "https://synapsa.realai.eu",
+                "homepage": "https://learn.synapsa.realai.eu",
                 "id": 97159209,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-29T19:04:03Z",
+                "last_commit": "2026-12-30T15:51:31Z",
                 "open_issues": 15,
                 "owner": "TarrySingh",
                 "repo": "Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials",
-                "stars": 4044,
+                "stars": 4045,
                 "topics": [
                   "ai-agents",
                   "ai-governance",
@@ -647,7 +647,7 @@
                 "open_issues": 36,
                 "owner": "Experience-Monks",
                 "repo": "math-as-code",
-                "stars": 15509,
+                "stars": 15508,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -668,7 +668,7 @@
                 "open_issues": 1,
                 "owner": "michiganrobotics",
                 "repo": "rob501",
-                "stars": 3096,
+                "stars": 3117,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -689,7 +689,7 @@
                 "open_issues": 5,
                 "owner": "TalalAlrawajfeh",
                 "repo": "mathematics-roadmap",
-                "stars": 3658,
+                "stars": 3659,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -710,7 +710,7 @@
                 "open_issues": 0,
                 "owner": "PlamenStilyianov",
                 "repo": "FinMathematics",
-                "stars": 1824,
+                "stars": 1828,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -731,7 +731,7 @@
                 "open_issues": 0,
                 "owner": "rossant",
                 "repo": "awesome-math",
-                "stars": 17462,
+                "stars": 17487,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -949,11 +949,11 @@
                 "id": 344192338,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-12-20T10:15:19Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-31T04:19:41Z",
+                "open_issues": 5,
                 "owner": "microsoft",
                 "repo": "IoT-For-Beginners",
-                "stars": 17265,
+                "stars": 17267,
                 "topics": [
                   "cpp",
                   "hacktoberfest",
@@ -982,10 +982,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-12-24T05:59:03Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "V33RU",
                 "repo": "awesome-connected-things-sec",
-                "stars": 3603,
+                "stars": 3605,
                 "topics": [
                   "automotive-security",
                   "awesome",
@@ -1088,7 +1088,7 @@
                 "open_issues": 170,
                 "owner": "mission-peace",
                 "repo": "interview",
-                "stars": 11364,
+                "stars": 11365,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -1109,7 +1109,7 @@
                 "open_issues": 2,
                 "owner": "Twipped",
                 "repo": "InterviewThis",
-                "stars": 6904,
+                "stars": 6905,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -1130,7 +1130,7 @@
                 "open_issues": 23,
                 "owner": "viraptor",
                 "repo": "reverse-interview",
-                "stars": 28703,
+                "stars": 28708,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -1147,11 +1147,11 @@
                 "id": 62607227,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-30T02:20:39Z",
-                "open_issues": 41,
+                "last_commit": "2027-01-02T05:13:13Z",
+                "open_issues": 39,
                 "owner": "yangshun",
                 "repo": "tech-interview-handbook",
-                "stars": 144213,
+                "stars": 144286,
                 "topics": [
                   "algorithm",
                   "algorithm-interview",
@@ -1183,7 +1183,7 @@
                 "open_issues": 16,
                 "owner": "Olshansk",
                 "repo": "interview",
-                "stars": 18397,
+                "stars": 18401,
                 "topics": [
                   "google-interview",
                   "guide",
@@ -1231,7 +1231,7 @@
                 "open_issues": 12,
                 "owner": "riti2409",
                 "repo": "Resources-for-preparation-Of-Placements",
-                "stars": 3763,
+                "stars": 3760,
                 "topics": [
                   "arrays-and-strings",
                   "c",
@@ -1462,10 +1462,10 @@
                 "language": "Swift",
                 "license": "MIT",
                 "last_commit": "2026-08-27T19:34:29Z",
-                "open_issues": 42,
+                "open_issues": 45,
                 "owner": "vsouza",
                 "repo": "awesome-ios",
-                "stars": 54468,
+                "stars": 54508,
                 "topics": [
                   "apple-swift",
                   "arkit",
@@ -1655,7 +1655,7 @@
                 "open_issues": 5,
                 "owner": "learning-zone",
                 "repo": "website-templates",
-                "stars": 6055,
+                "stars": 6057,
                 "topics": [
                   "css3",
                   "html-templates",
@@ -1706,7 +1706,7 @@
                 "open_issues": 11,
                 "owner": "wsvincent",
                 "repo": "awesome-django",
-                "stars": 11323,
+                "stars": 11324,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1873,11 +1873,11 @@
                 "id": 483309081,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-13T15:47:57Z",
-                "open_issues": 8,
+                "last_commit": "2027-01-02T08:05:18Z",
+                "open_issues": 10,
                 "owner": "jassics",
                 "repo": "security-study-plan",
-                "stars": 5386,
+                "stars": 5392,
                 "topics": [
                   "api-security",
                   "application-security",
@@ -1922,7 +1922,7 @@
                 "open_issues": 46,
                 "owner": "inancgumus",
                 "repo": "learngo",
-                "stars": 20214,
+                "stars": 20215,
                 "topics": [
                   "best-practices",
                   "course",
@@ -1995,10 +1995,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-10-15T07:51:27Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "ctjhoa",
                 "repo": "rust-learning",
-                "stars": 12308,
+                "stars": 12309,
                 "topics": [
                   "blog-article",
                   "book",
@@ -2049,7 +2049,7 @@
                 "open_issues": 2,
                 "owner": "smartherd",
                 "repo": "KotlinTutorial",
-                "stars": 293,
+                "stars": 292,
                 "topics": [
                   "android",
                   "functional-programming",
@@ -2118,7 +2118,7 @@
                 "open_issues": 0,
                 "owner": "rmolinamir",
                 "repo": "typescript-cheatsheet",
-                "stars": 817,
+                "stars": 816,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:31:53.584Z"
@@ -2135,7 +2135,7 @@
                 "id": 118820677,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-29T11:48:43Z",
+                "last_commit": "2026-12-30T05:44:36Z",
                 "open_issues": 21,
                 "owner": "labex-labs",
                 "repo": "python-cheatsheet",
@@ -2172,7 +2172,7 @@
                 "open_issues": 50,
                 "owner": "geektutu",
                 "repo": "7days-golang",
-                "stars": 17040,
+                "stars": 17038,
                 "topics": [
                   "golang",
                   "learning",
@@ -2276,11 +2276,11 @@
                 "id": 63477612,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-12-29T13:11:23Z",
-                "open_issues": 78,
+                "last_commit": "2026-12-31T10:57:40Z",
+                "open_issues": 89,
                 "owner": "TheAlgorithms",
                 "repo": "C-Plus-Plus",
-                "stars": 35008,
+                "stars": 35022,
                 "topics": [
                   "algorithm",
                   "algorithm-competitions",
@@ -2500,7 +2500,7 @@
                 "open_issues": 7,
                 "owner": "ruanbekker",
                 "repo": "cheatsheets",
-                "stars": 535,
+                "stars": 536,
                 "topics": [
                   "aws",
                   "bash",
@@ -2533,7 +2533,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2025-08-31T20:33:42Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "tchapi",
                 "repo": "markdown-cheatsheet",
                 "stars": 5320,
@@ -2590,10 +2590,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-12-26T09:25:10Z",
-                "open_issues": 121,
+                "open_issues": 123,
                 "owner": "LeCoupa",
                 "repo": "awesome-cheatsheets",
-                "stars": 46825,
+                "stars": 46827,
                 "topics": [
                   "backend",
                   "bash",
@@ -2856,7 +2856,7 @@
                 "open_issues": 61,
                 "owner": "kunal-kushwaha",
                 "repo": "DevOps-Bootcamp",
-                "stars": 2441,
+                "stars": 2440,
                 "topics": [
                   "ci-cd",
                   "cloud",
@@ -2914,7 +2914,7 @@
                 "open_issues": 16,
                 "owner": "nilbuild",
                 "repo": "design-patterns-for-humans",
-                "stars": 49013,
+                "stars": 49008,
                 "topics": [
                   "architecture",
                   "computer-science",
@@ -2986,11 +2986,11 @@
                 "id": 54346799,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-27T07:32:06Z",
-                "open_issues": 4128,
+                "last_commit": "2027-01-01T19:20:01Z",
+                "open_issues": 4260,
                 "owner": "public-apis",
                 "repo": "public-apis",
-                "stars": 507183,
+                "stars": 507929,
                 "topics": [
                   "api",
                   "apis",
@@ -3019,7 +3019,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:01:15.776Z",
+    "last_updated": "2027-01-02T11:18:07.910Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a collection of useful repositories providing resources for learning. Feel free to contribute here",
